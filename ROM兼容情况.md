@@ -1,7 +1,7 @@
 # 记录各个rom兼容情况
 
 ## 社区 ROM
-* LOS 正常使用
+* LOS 正常使用（部分Los构建的system/build.prop默认权限为600，可能需要手动修改否则部分应用会无限注册）
 * crDroid 正常使用
 
 ## 原厂系统/官改 ROM 系列
