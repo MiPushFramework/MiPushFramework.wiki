@@ -12,6 +12,8 @@
 * 简言意骇——让所有人——甚至是没有足够 Android 经验的人都能看懂
 * 格式——尽量让文章易于阅读，如多分段、熟练使用 Markdown 格式、英文数字和中文间加入空格等
 
+**我们会定期修正不符合规定的文章，以让项目变得更好。** 您可以点按上方 `X revisions` 来查看编辑记录。
+
 ------
 # 相关链接
 Telegram 群组： [@mipushframework](https://t.me/mipushframework)
